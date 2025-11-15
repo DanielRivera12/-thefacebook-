@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>thefacebook - Home</title>
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-left">
+            <a href="home.php">**thefacebook**</a>
+        </div>
+        <div class="navbar-right">
+            <?php 
+                $avatar = htmlspecialchars($user_data['avatar_url'] ?? 'images/default_avatar.gif'); 
+            ?>
+            <img src="<?= $avatar ?>" alt="Tu Avatar" class="nav-avatar">
+            
+            <a href="home.php">Perfil</a> | 
+            <a href="contact.php">Contacto</a> |
+            <a href="logout.php">Cerrar Sesión (<?= htmlspecialchars($user_data['first_name']) ?>)</a>
+        </div>
+    </nav>
+
+    <main class="content-container">
+        <h1>Bienvenido a thefacebook, <?= htmlspecialchars($user_data['first_name'] . ' ' . $user_data['last_name']) ?>.</h1>
+        
+        <div class="profile-card">
+            <div class="profile-info">
+                <h2>Información de Perfil</h2>
+                <p><strong>Nombre Completo:</strong> <?= htmlspecialchars($user_data['first_name'] . ' ' . $user_data['last_name']) ?></p>
+                <p><strong>Correo Universitario:</strong> <?= htmlspecialchars($user_data['email']) ?></p>
+                <p><strong>Fecha de Registro:</strong> <?= date('F j, Y', strtotime($user_data['registration_date'])) ?></p>
+                
+                <h3>Bio:</h3>
+                <p><?= nl2br(htmlspecialchars($user_data['bio'] ?? 'N/A. Edita tu perfil para agregar una biografía.')) ?></p>
+            </div>
+
+            <div class="profile-photo-container">
+                <img src="<?= $avatar ?>" alt="Tu Avatar">
+            </div>
+
+            <div class="profile-info">
+                <h2>Información de Perfil</h2>
+                <h3>Bio:</h3>
+                <p><?= nl2br(htmlspecialchars($user_data['bio'] ?? 'N/A. Edita tu perfil para agregar una biografía.')) ?></p>
+                
+                <div style="margin-top: 15px;">
+                    <a href="edit_profile.php" style="font-size: 12px; color: #3b5998; font-weight: bold;">[ Editar Perfil ]</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="status-box">
+            <p>¿Qué estás haciendo en The Facebook hoy?</p>
+        </div>
+    </main>
+</body>
+</html>

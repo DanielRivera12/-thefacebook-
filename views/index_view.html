@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>The Facebook - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>[thefacebook]</h1>
+        <nav class="auth-nav">
+            <a href="index.php">ingresar</a> | 
+            <a href="register.php">registrarse</a> | 
+            <a href="#">acerca de</a>
+        </nav>
+    </header>
+
+    <main class="login-page-container">
+        <div class="login-sidebar">
+
+            <?php if (!empty($login_error)): ?>
+                <div class="login-error-message">
+                    <?= htmlspecialchars($login_error) ?>
+                </div>
+            <?php endif; ?>
+
+            <form action="index.php" method="POST" class="login-form">
+
+                <div class="form-row">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+
+                <div class="form-buttons">
+                    <a href="register.php" class="btn-2004">register</a>
+                    <button type="submit" class="btn-2004">login</button>
+                </div>
+            </form>
+
+        </div>
+        <div class="main-box">
+        <div class="welcome-header">
+            <h4>¡Bienvenido a Facebook!</h4>
+        </div>
+        <div class="welcome-content">
+            <h1>[ Bienvenido a thefacebook ]</h1>
+            <p>thefacebook es un directorio en línea que conecta a personas a través de redes sociales en universidades.</p>
+            <p>Hemos abierto thefacebook para el público en general en la <strong>Universidad del Valle de Guatemala</strong>.</p>
+
+            <p>Puedes usar Thefacebook para:</p>
+            <ul>
+                <li>Buscar personas en tu universidad</li>
+                <li>Averiguar quiénes están en tus clases</li>
+                <li>Buscar a los amigos de tus amigos</li>
+                <li>Ver una visualización de tu red social</li>
+            </ul>
+
+            <p>Para comenzar, haz click abajo para registrarte. Si ya te has registrado, puedes iniciar sesión.</p>
+
+            <div class="bottom-buttons">
+                <a href="register.php" class="register-button-large">Registrarse</a>
+                <a href="index.php" class="login-button-large">Ingresar</a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

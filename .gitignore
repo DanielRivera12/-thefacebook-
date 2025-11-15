@@ -1,0 +1,4 @@
+# Archivos y Carpetas Ignoradas
+/images/avatars/* # Ignora las fotos subidas por los usuarios
+db_connection.php   # ¡CRUCIAL! No subir credenciales de BD
+*.sql               # Archivos de base de datos

@@ -1,0 +1,321 @@
+/* css/style.css - Estilo de The Facebook (2004) */
+
+/* ========================================================= */
+/* 1. RESET Y BASE */
+/* ========================================================= */
+body {
+    font-family: 'Lucida Grande', 'Lucida Sans Unicode', Arial, sans-serif; 
+    background-color: #f7f7f7; /* Gris claro de fondo */
+    margin: 0;
+    padding: 0;
+    color: #333;
+    font-size: 13px;
+}
+
+a {
+    color: #3b5998; /* Azul institucional para enlaces */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1, h2, h3 {
+    color: #3b5998;
+    margin-top: 0;
+}
+
+/* ========================================================= */
+/* 2. DISEÑO DEL HEADER Y LOGIN (index.php) */
+/* ========================================================= */
+header {
+    background-color: #3b5998;
+    padding: 10px 600px;
+    border-bottom: 2px solid #294068;
+}
+.bienvenido-facebook{
+    background-color: #3b5998;
+    color: white;
+    text-align: left;
+    font-size: 15px;
+    margin: 0 auto;
+}
+/* LOGO */
+header h1 {
+    color: #9cc3ff;
+    font-size: 50px;
+    font-weight: 900;
+    margin: 0 0 0 0; /* separación hacia los links */
+    text-align: right;   /* ← A la derecha */
+}
+.auth-nav {
+    font-size: 12px;
+    text-align: right;   /* ← también a la izquierda */
+}
+
+.auth-nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 2px;
+}
+.auth-nav a:hover {
+    text-decoration: underline;
+}
+/* --------------------------------------------- */
+/*  ESTILOS ORIGINALES THEFACEBOOK 2004          */
+/* --------------------------------------------- */
+
+/* Contenedor principal en dos columnas */
+.login-page-container {
+    width: 780px;                 /* ancho total exacto del layout */
+    margin: 20px auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    font-family: Tahoma, sans-serif;
+}
+
+/* --------------------------------------------- */
+/*  COLUMNA IZQUIERDA (LOGIN)                    */
+/* --------------------------------------------- */
+
+/* Contenedor del formulario */
+.login-form {
+    font-family: Tahoma, sans-serif;
+    font-size: 11px;
+}
+
+/* Cada bloque label + input */
+.form-row {
+    display: flex;
+    flex-direction: column;        /* label arriba, input abajo */
+    margin-bottom: 10px;
+}
+
+/* Label alineada a la derecha */
+.form-row label {
+    font-size: 11px;
+    font-weight: bold;
+    text-align: right;             /* alineación exacta */
+    margin-bottom: 3px;
+    padding-right: 2px;
+}
+
+/* Input estilo 2004 */
+.form-row input {
+    width: 150px;
+    padding: 3px;
+    font-size: 11px;
+    font-family: Tahoma, sans-serif;
+    border: 1px solid #808080;
+}
+
+/* Botones estilo 2004 */
+.btn-2004 {
+    background: #6d84b4;
+    color: white;
+    padding: 3px 12px;
+    border: 1px solid #3b5998;
+    font-size: 11px;
+    font-family: Tahoma, sans-serif;
+    text-decoration: none;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.btn-2004:hover {
+    background: #3b5998;
+}
+
+/* Contenedor botones */
+.form-buttons {
+    margin-top: 5px;
+}
+
+
+/* --------------------------------------------- */
+/*  COLUMNA DERECHA: FRANJA AZUL + CONTENIDO     */
+/* --------------------------------------------- */
+
+.main-box {
+    width: 530px;                 /* ANCHO EXACTO DEL ORIGINAL */
+}
+
+/* FRANJA AZUL SUPERIOR */
+.welcome-header {
+    background-color: #3B5998;    /* azul Harvard exacto */
+    color: white;
+    padding: 4px 10px;            /* delgada, como la original */
+    border: 1px solid #2d4373;
+    border-bottom: none;          /* se une con la caja blanca */
+    font-size: 11px;
+    font-weight: bold;
+    text-align: left;
+    font-family: Tahoma, sans-serif;
+}
+
+.welcome-header h4 {
+    margin: 0;
+    padding: 0;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* CUADRO BLANCO PRINCIPAL */
+.welcome-content {
+    background-color: #ffffff;
+    border: 1px solid #b7b7b7;    /* gris idéntico al original */
+    padding: 15px 20px;
+    font-size: 12px;
+    font-family: Tahoma, sans-serif;
+    line-height: 16px;
+}
+
+/* TÍTULO DENTRO DEL CUADRO BLANCO */
+.welcome-content h1 {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+/* BOTONES INFERIORES */
+.bottom-buttons {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.register-button-large,
+.login-button-large {
+    background-color: #3B5998;
+    color: white;
+    padding: 6px 15px;
+    border: 1px solid #2d4373;
+    font-size: 12px;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+
+/* ========================================================= */
+/* 3. BARRA DE NAVEGACIÓN EN HOME Y CONTACTO */
+/* ========================================================= */
+
+.navbar {
+    background-color: #6d84b4; /* Azul más claro */
+    color: white;
+    padding: 5px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 30px;
+}
+
+.navbar-left, .navbar-right {
+    width: 450px; /* Asegura la alineación del contenido de la nav-bar */
+    padding: 0 10px;
+}
+
+.navbar-left {
+    text-align: right;
+}
+.navbar-right {
+    text-align: left;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 10px;
+    font-size: 12px;
+}
+
+.nav-avatar {
+    width: 20px;
+    height: 20px;
+    border: 1px solid white;
+    vertical-align: middle;
+    margin-right: 5px;
+    object-fit: cover;
+}
+
+/* ========================================================= */
+/* 4. CONTENIDO PRINCIPAL (HOME Y CONTACTO) */
+/* ========================================================= */
+
+/* --- Nuevo estilo para el área de texto en edición de perfil --- */
+textarea {
+    box-sizing: border-box; /* Asegura que padding y border no aumenten el ancho total */
+}
+.content-container {
+    width: 900px; 
+    margin: 15px auto;
+    padding: 10px;
+}
+
+/* Estilo del Avatar de Perfil */
+.profile-card {
+    display: flex; /* Divide en dos columnas */
+    gap: 30px;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.profile-info {
+    width: 70%; 
+}
+
+.profile-photo-container {
+    width: 30%;
+    text-align: center;
+}
+
+.profile-photo-container img {
+    /* Tamaño fijo para corregir el avatar gigante */
+    width: 150px;
+    height: 150px;
+    border: 1px solid #999;
+    background-color: #eee;
+    object-fit: cover;
+}
+
+.content-container h1 {
+    font-size: 20px;
+    color: #333;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+
+/* ---------------------------------- */
+/* Estilos de Creadores (contact.php) */
+/* ---------------------------------- */
+.creators-section {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.creator-card {
+    width: 30%;
+    text-align: center;
+}
+
+.creator-photo {
+    width: 100px;
+    height: 100px;
+    border: 2px solid #ddd;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
